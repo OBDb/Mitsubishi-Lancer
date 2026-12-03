@@ -1,23 +1,23 @@
 command_id: 6A0.514.21AD|fc=1
 test_cases:
 - expected_values:
-    MITSUBISHI_ODO: 64609
+    LANCER_ODO: 64609
   response: 5140561AD61FC00
 - expected_values:
-    MITSUBISHI_ODO: 64614
+    LANCER_ODO: 64614
   response: 5140561AD66FC00
 - expected_values:
-    MITSUBISHI_ODO: 64631
+    LANCER_ODO: 64631
   response: 5140561AD77FC00
 - expected_values:
-    MITSUBISHI_ODO: 64632
+    LANCER_ODO: 64632
   response: 5140561AD78FC00
 - expected_values:
-    MITSUBISHI_ODO: 64676
+    LANCER_ODO: 64676
   response: 5140561ADA4FC00
 - expected_values:
-    MITSUBISHI_ODO: 64679
+    LANCER_ODO: 64679
   response: 5140561ADA7FC00
 - expected_values:
-    MITSUBISHI_ODO: 64681
+    LANCER_ODO: 64681
   response: 5140561ADA9FC00

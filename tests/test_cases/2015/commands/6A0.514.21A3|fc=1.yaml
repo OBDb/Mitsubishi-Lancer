@@ -1,32 +1,32 @@
 command_id: 6A0.514.21A3|fc=1
 test_cases:
 - expected_values:
-    MITSUBISHI_FLI: 67
+    LANCER_FLI: 67
   response: 5140561A3020253
 - expected_values:
-    MITSUBISHI_FLI: 65
+    LANCER_FLI: 65
   response: 5140561A3050251
 - expected_values:
-    MITSUBISHI_FLI: 96
+    LANCER_FLI: 96
   response: 5140561A3250170
 - expected_values:
-    MITSUBISHI_FLI: 79
+    LANCER_FLI: 79
   response: 5140561A366015F
 - expected_values:
-    MITSUBISHI_FLI: 100
+    LANCER_FLI: 100
   response: 5140561A386007F
 - expected_values:
-    MITSUBISHI_FLI: 90
+    LANCER_FLI: 90
   response: 5140561A389006A
 - expected_values:
-    MITSUBISHI_FLI: 92
+    LANCER_FLI: 92
   response: 5140561A3D7006C
 - expected_values:
-    MITSUBISHI_FLI: 100
+    LANCER_FLI: 100
   response: 5140561A3D7007F
 - expected_values:
-    MITSUBISHI_FLI: 92
+    LANCER_FLI: 92
   response: 5140561A3D8006C
 - expected_values:
-    MITSUBISHI_FLI: 60
+    LANCER_FLI: 60
   response: 5140561A3F5014C
