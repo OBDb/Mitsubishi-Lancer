@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.210A
+test_cases:
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -2.5
+  response: 7E807610A43407C0F66
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -2.5
+  response: 7E807610A44C57C0F66
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A45267B0F60
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A45267B0F66
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -4.375
+  response: 7E807610A45E8790F40
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A464A7B0F40
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A464A7B0F60
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A464A7B0F66
+- expected_values:
+    LANCER_MPI_VVT_PHASE_ANGLE: -3.125
+  response: 7E807610A470C7B0F60
