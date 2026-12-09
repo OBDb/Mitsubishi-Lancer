@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2115
+test_cases:
+- expected_values:
+    LANCER_7E0_2115_RAW: 1107296256
+  response: '7E80761150042000000'
+- expected_values:
+    LANCER_7E0_2115_RAW: 2264924160
+  response: '7E80761150087000000'

@@ -1,0 +1,12 @@
+command_id: 7E1.7E9.2106|fc=1
+test_cases:
+- expected_values:
+    LANCER_CVT_GEAR_AT_NUMBER: 1
+    LANCER_CVT_SELECTOR_DS: 0
+    LANCER_CVT_SELECTOR_DS_7E1_06: 0
+  response: '7E9056106040000'
+- expected_values:
+    LANCER_CVT_GEAR_AT_NUMBER: 1
+    LANCER_CVT_SELECTOR_DS: 0
+    LANCER_CVT_SELECTOR_DS_7E1_06: 0
+  response: '7E9056106080000'

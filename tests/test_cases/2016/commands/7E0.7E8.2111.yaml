@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2111
+test_cases:
+- expected_values:
+    LANCER_7E0_2111_RAW: 100
+  response: '7E80761110000000064'
+- expected_values:
+    LANCER_7E0_2111_RAW: 151
+  response: '7E80761110000000097'
