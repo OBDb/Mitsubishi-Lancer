@@ -1,0 +1,12 @@
+command_id: 7E0.7E8.2102
+test_cases:
+- expected_values:
+    LANCER_BP: 0
+    LANCER_MPI_ECT: 38
+    LANCER_MPI_IAT: 36
+  response: 7E80761024C4E000000
+- expected_values:
+    LANCER_BP: 0
+    LANCER_MPI_ECT: 38
+    LANCER_MPI_IAT: 37
+  response: 7E80761024D4E000000

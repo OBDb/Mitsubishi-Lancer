@@ -1,0 +1,14 @@
+command_id: 6A0.514.21A3|fc=1
+test_cases:
+- expected_values:
+    LANCER_FLI: 31
+  response: 5140561A366032F
+- expected_values:
+    LANCER_FLI: 30
+  response: 5140561A36C032E
+- expected_values:
+    LANCER_FLI: 31
+  response: 5140561A36C032F
+- expected_values:
+    LANCER_FLI: 31
+  response: 5140561A371032F

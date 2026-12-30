@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.2103|fc=1
+test_cases:
+- expected_values:
+    LANCER_7E1_2103_RAW: 514
+  response: |-
+    7E910126103020200B4
+    7E921EA0000FEFEF040
+    7E92200004F00000024
+- expected_values:
+    LANCER_7E1_2103_RAW: 514
+  response: |-
+    7E910126103020200B4
+    7E921EA0000FEFEF040
+    7E92200004F0000726C

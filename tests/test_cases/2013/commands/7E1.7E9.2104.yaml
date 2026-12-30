@@ -1,0 +1,27 @@
+command_id: 7E1.7E9.2104
+test_cases:
+- expected_values:
+    LANCER_7E1_2104_RAW: 9154
+  response: |-
+    7E9100C610423C23131
+    7E92180653400000003
+- expected_values:
+    LANCER_7E1_2104_RAW: 9154
+  response: |-
+    7E9100C610423C23131
+    7E92180653400000073
+- expected_values:
+    LANCER_7E1_2104_RAW: 9154
+  response: |-
+    7E9100C610423C23131
+    7E9218065340000009D
+- expected_values:
+    LANCER_7E1_2104_RAW: 9154
+  response: |-
+    7E9100C610423C23131
+    7E92180653500000003
+- expected_values:
+    LANCER_7E1_2104_RAW: 9154
+  response: |-
+    7E9100C610423C23131
+    7E9218065350000009D
