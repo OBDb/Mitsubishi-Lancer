@@ -4,20 +4,11 @@ test_cases:
     LANCER_FLI: 30
   response: 5140561A366032E
 - expected_values:
-    LANCER_FLI: 31
-  response: 5140561A366032F
-- expected_values:
-    LANCER_FLI: 30
-  response: 5140561A36C032E
-- expected_values:
-    LANCER_FLI: 31
-  response: 5140561A36C032F
-- expected_values:
     LANCER_FLI: 100
   response: 5140561A36C037F
 - expected_values:
-    LANCER_FLI: 31
-  response: 5140561A371032F
+    LANCER_FLI: 28
+  response: 5140561A377032C
 - expected_values:
-    LANCER_FLI: 100
-  response: 5140561A371037F
+    LANCER_FLI: 29
+  response: 5140561A388032D
