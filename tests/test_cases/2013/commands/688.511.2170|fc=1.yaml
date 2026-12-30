@@ -5,4 +5,4 @@ test_cases:
   response: '5110761700000047500'
 - expected_values:
     LANCER_AC_A_C_COMPRESSOR_DRIVE_FLAG: 0
-  response: '5110761700000048E00'
+  response: 5110761700000048F00

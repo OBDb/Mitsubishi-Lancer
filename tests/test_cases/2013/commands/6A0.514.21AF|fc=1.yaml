@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     LANCER_DASHBOARD_V: 12.2
   response: 5140361AF7A
+- expected_values:
+    LANCER_DASHBOARD_V: 12.6
+  response: 5140361AF7E
