@@ -3,6 +3,16 @@ test_cases:
 - expected_values:
     LANCER_ODO_784: 271257.6
   response: |-
+    7851009615400087529
+    78521640A04FFFFFFFF
+- expected_values:
+    LANCER_ODO_784: 271257.6
+  response: |-
+    7851009615400087629
+    78521640A04FFFFFFFF
+- expected_values:
+    LANCER_ODO_784: 271257.6
+  response: |-
     7851009615400087729
     78521640A04FFFFFFFF
 - expected_values:

@@ -2,6 +2,11 @@ command_id: 688.511.2122|fc=1
 test_cases:
 - expected_values:
     LANCER_AC_OUTPUT_MODE: 0
+    LANCER_AC_OUTPUT_VSS_AS: 0
+    LANCER_AC_OUTPUT_VSS_DR: 0
+  response: '5110761220000000200'
+- expected_values:
+    LANCER_AC_OUTPUT_MODE: 0
     LANCER_AC_OUTPUT_VSS_AS: 16
     LANCER_AC_OUTPUT_VSS_DR: 16
   response: 511076122FFFF000200
