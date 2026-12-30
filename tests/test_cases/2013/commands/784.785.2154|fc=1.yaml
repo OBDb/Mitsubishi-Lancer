@@ -1,0 +1,12 @@
+command_id: 784.785.2154|fc=1
+test_cases:
+- expected_values:
+    LANCER_ODO_784: 271257.6
+  response: |-
+    7851009615400087729
+    78521640A04FFFFFFFF
+- expected_values:
+    LANCER_ODO_784: 271257.6
+  response: |-
+    7851009615400087829
+    78521640A04FFFFFFFF

@@ -1,0 +1,5 @@
+command_id: 6A0.514.21AD|fc=1
+test_cases:
+- expected_values:
+    LANCER_ODO: 271258
+  response: 5140561AD9A2304

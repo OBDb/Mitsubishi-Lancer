@@ -1,0 +1,6 @@
+command_id: 688.511.2113|fc=1
+test_cases:
+- expected_values:
+    LANCER_AC_RPM: 0
+    LANCER_AC_VSS: 0
+  response: 511076113BC00000000

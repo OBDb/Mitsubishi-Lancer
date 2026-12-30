@@ -1,0 +1,8 @@
+command_id: 6A0.514.21AF|fc=1
+test_cases:
+- expected_values:
+    LANCER_DASHBOARD_V: 12.1
+  response: 5140361AF79
+- expected_values:
+    LANCER_DASHBOARD_V: 12.2
+  response: 5140361AF7A
