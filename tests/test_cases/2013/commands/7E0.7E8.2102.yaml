@@ -10,3 +10,8 @@ test_cases:
     LANCER_MPI_ECT: 38
     LANCER_MPI_IAT: 37
   response: 7E80761024D4E000000
+- expected_values:
+    LANCER_BP: 0
+    LANCER_MPI_ECT: 37
+    LANCER_MPI_IAT: 38
+  response: 7E80761024E4D000000
