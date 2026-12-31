@@ -4,3 +4,7 @@ test_cases:
     LANCER_AC_RPM: 0
     LANCER_AC_VSS: 0
   response: 511076113BC00000000
+- expected_values:
+    LANCER_AC_RPM: 661
+    LANCER_AC_VSS: 0
+  response: 511076113C002950000

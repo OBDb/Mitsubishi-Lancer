@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     LANCER_AC_AAT: 31
   response: '5110761118E00000000'
+- expected_values:
+    LANCER_AC_AAT: 32.5
+  response: 511076111913C000000
